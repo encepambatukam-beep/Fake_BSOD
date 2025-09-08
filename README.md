@@ -1,1 +1,1 @@
-Just fake BSOD i just made
+Just fake BSOD i made
